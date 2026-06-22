@@ -1,0 +1,11 @@
+Hostname,IP,Severity,CVE,Title,Status
+server01,10.0.0.1,Critical,CVE-2025-1111,OpenSSL Remote Code Execution,Active
+server01,10.0.0.1,High,CVE-2025-1112,Apache Vulnerability,Active
+server02,10.0.0.2,Medium,CVE-2025-1113,TLS Weak Cipher,Fixed
+server03,10.0.0.3,Critical,CVE-2025-1114,Windows Privilege Escalation,Active
+server03,10.0.0.3,High,CVE-2025-1115,SMB Vulnerability,Fixed
+server04,10.0.0.4,Low,CVE-2025-1116,Information Disclosure,New
+server05,10.0.0.5,Critical,CVE-2025-1117,Log4j Remote Code Execution,New
+server05,10.0.0.5,High,CVE-2025-1118,Outdated Software,Fixed
+server06,10.0.0.6,Medium,CVE-2025-1119,Weak SSL Configuration,Reopened
+server07,10.0.0.7,Critical,CVE-2025-1120,Kernel Vulnerability,Fixed

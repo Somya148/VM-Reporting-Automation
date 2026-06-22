@@ -1,0 +1,16 @@
+=== Vulnerability Summary ===
+Total Vulnerabilities: 10
+Critical: 4
+High: 3
+Medium: 2
+Low: 1
+
+=== Top Vulnerable Servers ===
+Hostname
+server01    2
+server03    2
+server05    2
+server02    1
+server04    1
+server06    1
+server07    1
